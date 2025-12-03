@@ -1,0 +1,191 @@
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>About — BtechIT</title>
+		<meta name="description" content="About BtechIT — mission, team and what we do." />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+		<style>
+			:root{
+				--bg:#0f1724;
+				--card:#0b1220;
+				--muted:#9aa7b2;
+				--accent:#06b6d4;
+				--glass: rgba(255,255,255,0.03);
+				--max-width:1100px;
+				--radius:12px;
+				color-scheme: dark;
+			}
+			*{box-sizing:border-box}
+			html,body{height:100%}
+			body{
+				margin:0;
+				font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;
+				background:linear-gradient(180deg,#071021 0%, #081226 60%);
+				color:#e6eef3;
+				-webkit-font-smoothing:antialiased;
+				-moz-osx-font-smoothing:grayscale;
+				line-height:1.45;
+				padding:32px 16px;
+			}
+			.container{max-width:var(--max-width);margin:0 auto}
+			header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
+			.brand{display:flex;gap:12px;align-items:center}
+			.logo{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:grid;place-items:center;font-weight:700}
+			nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600}
+			nav a:hover{color:var(--accent)}
+
+			.hero{display:grid;grid-template-columns:1fr;gap:22px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:28px;border-radius:var(--radius);box-shadow:0 6px 20px rgba(2,6,23,0.6);align-items:center}
+			.hero-inner{display:flex;gap:20px;align-items:center}
+			.hero-text h1{margin:0 0 8px;font-size: clamp(20px, 3.6vw, 36px)}
+			.lead{color:var(--muted);margin:0 0 14px}
+			.cta{display:inline-flex;align-items:center;gap:10px;padding:10px 16px;background:var(--accent);color:#042027;border-radius:10px;font-weight:700;text-decoration:none}
+			.hero-graphic{width:140px;height:100px;border-radius:10px;background:linear-gradient(135deg,#0ea5a4,#7c3aed);display:grid;place-items:center;font-weight:700}
+
+			.grid{display:grid;gap:18px;margin-top:22px}
+			.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+			.card{background:var(--card);padding:18px;border-radius:10px;border:1px solid rgba(255,255,255,0.03)}
+			.card h3{margin:0 0 8px;font-size:16px}
+			.card p{margin:0;color:var(--muted);font-size:14px}
+
+			.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:16px;margin-top:6px}
+			.member{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:16px;border-radius:10px;text-align:center}
+			.avatar{width:72px;height:72px;border-radius:50%;display:inline-grid;place-items:center;font-weight:700;margin-bottom:10px;background:linear-gradient(135deg,#06b6d4,#7c3aed);color:#021017}
+			.member h4{margin:6px 0 4px;font-size:15px}
+			.member p{margin:0;font-size:13px;color:var(--muted)}
+
+			.timeline{display:flex;flex-direction:column;gap:12px}
+			.t-item{display:flex;gap:12px;align-items:flex-start}
+			.t-dot{width:10px;height:10px;border-radius:50%;background:var(--accent);margin-top:6px}
+			.t-body p{margin:0;color:var(--muted);font-size:14px}
+
+			footer{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,255,0.02);display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:14px}
+
+			@media(min-width:820px){
+				.hero{grid-template-columns:1fr 360px}
+				body{padding:40px}
+			}
+
+		</style>
+	</head>
+	<body>
+		<div class="container">
+			<header>
+				<div class="brand">
+					<div class="logo">BT</div>
+					<div>
+						<div style="font-weight:700">BtechIT</div>
+						<div style="font-size:12px;color:var(--muted)">Engineering better digital experiences</div>
+					</div>
+				</div>
+				<nav>
+					<a href="home.html">Home</a>
+					<a href="about.html">About</a>
+					<a href="contact.html">Contact</a>
+				</nav>
+			</header>
+
+			<main>
+				<section class="hero">
+					<div class="hero-inner">
+						<div class="hero-text">
+							<h1>We build useful, reliable software for real people</h1>
+							<p class="lead">BtechIT combines practical engineering and thoughtful design to ship products that solve important problems. We focus on simplicity, performance and clear communication.</p>
+							<a class="cta" href="contact.html">Work with us →</a>
+						</div>
+					</div>
+					<div class="hero-graphic" aria-hidden="true">About</div>
+				</section>
+
+				<section class="grid" aria-labelledby="mission">
+					<div class="card">
+						<h3 id="mission">Our mission</h3>
+						<p>Deliver accessible, maintainable software engineered for scale. We help teams move faster while keeping code quality and user experience front-and-center.</p>
+					</div>
+
+					<div class="cards">
+						<div class="card">
+							<h3>Product Engineering</h3>
+							<p>End-to-end development: prototyping, implementation, and iteration with measurable outcomes.</p>
+						</div>
+						<div class="card">
+							<h3>UX & Design</h3>
+							<p>Design systems, interaction patterns and accessible interfaces that delight users.</p>
+						</div>
+						<div class="card">
+							<h3>Cloud & DevOps</h3>
+							<p>Reliable deployment pipelines, monitoring and infrastructure automation for production readiness.</p>
+						</div>
+					</div>
+				</section>
+
+				<section style="margin-top:22px">
+					<h2 style="margin:0 0 10px">Team</h2>
+					<div class="team">
+						<div class="member">
+							<div class="avatar">AL</div>
+							<h4>Alice Larson</h4>
+							<p>Lead Engineer — frontend, accessibility</p>
+						</div>
+						<div class="member">
+							<div class="avatar">RG</div>
+							<h4>Ravi Gupta</h4>
+							<p>Backend & Cloud</p>
+						</div>
+						<div class="member">
+							<div class="avatar">MK</div>
+							<h4>Maya Khan</h4>
+							<p>Product & Design</p>
+						</div>
+						<div class="member">
+							<div class="avatar">TS</div>
+							<h4>Tom Smith</h4>
+							<p>DevOps / SRE</p>
+						</div>
+					</div>
+				</section>
+
+				<section style="margin-top:22px">
+					<h2 style="margin:0 0 10px">Our story</h2>
+					<div class="timeline">
+						<div class="t-item">
+							<div class="t-dot" aria-hidden></div>
+							<div class="t-body"><strong>2019</strong> <p style="margin-top:6px">Founded by engineers frustrated with overcomplicated tooling.</p></div>
+						</div>
+						<div class="t-item">
+							<div class="t-dot"></div>
+							<div class="t-body"><strong>2021</strong> <p style="margin-top:6px">First product launch; reached thousands of users in week one.</p></div>
+						</div>
+						<div class="t-item">
+							<div class="t-dot"></div>
+							<div class="t-body"><strong>Today</strong> <p style="margin-top:6px">Helping teams ship reliable, maintainable software across industries.</p></div>
+						</div>
+					</div>
+				</section>
+
+				<section style="margin-top:28px;padding:18px;background:var(--glass);border-radius:10px;display:flex;align-items:center;justify-content:space-between;gap:12px">
+					<div>
+						<strong>Ready to start a project?</strong>
+						<div style="color:var(--muted);">Tell us about your goals and we'll respond within 48 hours.</div>
+					</div>
+					<div>
+						<a class="cta" href="contact.html">Get in touch</a>
+					</div>
+				</section>
+
+			</main>
+
+			<footer>
+				<div>© <strong>BtechIT</strong> — Engineering & design</div>
+				<div style="display:flex;gap:12px">
+					<a href="contact.html" style="color:var(--muted);text-decoration:none">Contact</a>
+					<a href="#" style="color:var(--muted);text-decoration:none">Privacy</a>
+				</div>
+			</footer>
+
+		</div>
+	</body>
+</html>
