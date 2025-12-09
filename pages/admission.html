@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admission — B.Tech in IT</title>
+  <meta name="description" content="Admission information for the B.Tech in IT program" />
+  <style>
+    ::before,*::after{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial;line-height:1.5;color:#0f172a;background:linear-gradient(180deg,#f8fafc 0%,#ffffff 100%)}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,#0ea5e9,#7c3aed);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:18px}
+    nav ul{list-style:none;display:flex;gap:18px;margin:0;padding:0}
+    nav a{color:#0f172a;text-decoration:none;font-weight:600}
+    .card{background:white;border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+    .muted{color:#64748b;font-size:14px}
+    footer{margin-top:36px;padding:24px 0;color:#64748b;border-top:1px solid #e6eef9}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div style="display:flex;gap:12px;align-items:center">
+        <div class="logo">IT</div>
+        <div>
+          <div style="font-weight:800">B.Tech in Information Technology</div>
+          <div class="muted" style="font-size:13px">Department of Computer Science & IT</div>
+        </div>
+      </div>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="aboutus.html">About</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="faculty.html">Faculty</a></li>
+          <li><a href="admission.html">Admission</a></li>
+          <li><a class="cta" href="apply.html">Apply</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Admission & How to Apply</h1>
+      <div class="card">
+        <p class="muted">Eligibility: High school diploma with strong mathematics; specific country/institution requirements may apply. International students should check visa and language requirements.</p>
+        <ol>
+          <li>Prepare transcripts, CV, and a statement of purpose.</li>
+          <li>Submit the online application and pay the application fee.</li>
+          <li>Attend interview (if required) and provide references.</li>
+          <li>Receive offer and confirm enrollment before the deadline.</li>
+        </ol>
+        <p class="muted"><strong>Scholarships:</strong> Merit- and need-based scholarships are available — check the scholarships page for details.</p>
+      </div>
+    </main>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
+        <div>
+          <strong>B.Tech in IT</strong>
+          <div class="muted">Department of Computer Science & IT — Empowering the next generation of technologists.</div>
+        </div>
+        <div class="muted">© <span id="year"></span> Department of IT</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

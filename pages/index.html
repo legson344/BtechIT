@@ -1,191 +1,294 @@
-
 <!doctype html>
 <html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width,initial-scale=1" />
-		<title>About — BtechIT</title>
-		<meta name="description" content="About BtechIT — mission, team and what we do." />
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-		<style>
-			:root{
-				--bg:#0f1724;
-				--card:#0b1220;
-				--muted:#9aa7b2;
-				--accent:#06b6d4;
-				--glass: rgba(255,255,255,0.03);
-				--max-width:1100px;
-				--radius:12px;
-				color-scheme: dark;
-			}
-			*{box-sizing:border-box}
-			html,body{height:100%}
-			body{
-				margin:0;
-				font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;
-				background:linear-gradient(180deg,#071021 0%, #081226 60%);
-				color:#e6eef3;
-				-webkit-font-smoothing:antialiased;
-				-moz-osx-font-smoothing:grayscale;
-				line-height:1.45;
-				padding:32px 16px;
-			}
-			.container{max-width:var(--max-width);margin:0 auto}
-			header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
-			.brand{display:flex;gap:12px;align-items:center}
-			.logo{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:grid;place-items:center;font-weight:700}
-			nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600}
-			nav a:hover{color:var(--accent)}
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bachelor of Information Technology MIS</title>
+  <meta name="description" content="B.Tech in IT — program overview, curriculum, admission, faculty, and contact." />
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+  <style>
+    /* Basic reset */
+    ::before,*::after{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;line-height:1.5;color:#0f172a;background:linear-gradient(180deg,#b2e4ec 0%,#b5cbe8 100%)}
 
-			.hero{display:grid;grid-template-columns:1fr;gap:22px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:28px;border-radius:var(--radius);box-shadow:0 6px 20px rgba(2,6,23,0.6);align-items:center}
-			.hero-inner{display:flex;gap:20px;align-items:center}
-			.hero-text h1{margin:0 0 8px;font-size: clamp(20px, 3.6vw, 36px)}
-			.lead{color:var(--muted);margin:0 0 14px}
-			.cta{display:inline-flex;align-items:center;gap:10px;padding:10px 16px;background:var(--accent);color:#042027;border-radius:10px;font-weight:700;text-decoration:none}
-			.hero-graphic{width:140px;height:100px;border-radius:10px;background:linear-gradient(135deg,#0ea5a4,#7c3aed);display:grid;place-items:center;font-weight:700}
+    /* Container */
+    .container{max-width:1100px;margin:0 auto;padding:24px}
 
-			.grid{display:grid;gap:18px;margin-top:22px}
-			.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-			.card{background:var(--card);padding:18px;border-radius:10px;border:1px solid rgba(255,255,255,0.03)}
-			.card h3{margin:0 0 8px;font-size:16px}
-			.card p{margin:0;color:var(--muted);font-size:14px}
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,#0ea5e9,#7c3aed);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:18px}
+    nav ul{list-style:none;display:flex;gap:18px;margin:0;padding:0}
+    nav a{color:#0f172a;text-decoration:none;font-weight:600}
+    .cta{background:#0e24e9;color:white;padding:8px 14px;border-radius:8px;text-decoration:none;font-weight:700}
 
-			.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:16px;margin-top:6px}
-			.member{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:16px;border-radius:10px;text-align:center}
-			.avatar{width:72px;height:72px;border-radius:50%;display:inline-grid;place-items:center;font-weight:700;margin-bottom:10px;background:linear-gradient(135deg,#06b6d4,#7c3aed);color:#021017}
-			.member h4{margin:6px 0 4px;font-size:15px}
-			.member p{margin:0;font-size:13px;color:var(--muted)}
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr;gap:24px;align-items:center;padding:36px 0}
+    .hero h1{font-size:32px;margin:0;color:#0f172a}
+    .hero p{color:#334155;margin-top:8px}
+    .hero .hero-actions{margin-top:18px;display:flex;gap:12px}
+    .btn{padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:700}
+    .btn-primary{background:#0ea5e9;color:white}
+    .btn-outline{background:transparent;border:2px solid #cbd5e1;color:#0f172a}
 
-			.timeline{display:flex;flex-direction:column;gap:12px}
-			.t-item{display:flex;gap:12px;align-items:flex-start}
-			.t-dot{width:10px;height:10px;border-radius:50%;background:var(--accent);margin-top:6px}
-			.t-body p{margin:0;color:var(--muted);font-size:14px}
+    /* Grid sections */
+    .grid{display:grid;gap:18px}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+    .card{background:white;border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+    .card h3{margin:0 0 8px 0}
+    .muted{color:#64748b;font-size:14px}
 
-			footer{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,255,0.02);display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:14px}
+    /* Curriculum */
+    .curriculum ul{padding-left:18px}
 
-			@media(min-width:820px){
-				.hero{grid-template-columns:1fr 360px}
-				body{padding:40px}
-			}
+    /* Faculty */
+    .faculty{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+    .avatar{width:72px;height:72px;border-radius:12px;background:#eef2ff;display:inline-grid;place-items:center;font-weight:700}
 
-		</style>
-	</head>
-	<body>
-		<div class="container">
-			<header>
-				<div class="brand">
-					<div class="logo">BT</div>
-					<div>
-						<div style="font-weight:700">BtechIT</div>
-						<div style="font-size:12px;color:var(--muted)">Engineering better digital experiences</div>
-					</div>
-				</div>
-				<nav>
-					<a href="../pages/home.html">Home</a>
-					<a href="../pages/about.html">About</a>
-					<a href="../pages/contact.html">Contact</a>
-				</nav>
-			</header>
+    /* Contact */
+    form{display:grid;gap:12px}
+    input,textarea,select{padding:10px;border-radius:8px;border:1px solid #e6e9ef;font-size:15px}
+    textarea{min-height:110px}
 
-			<main>
-				<section class="hero">
-					<div class="hero-inner">
-						<div class="hero-text">
-							<h1>We build useful, reliable software for real people</h1>
-							<p class="lead">BtechIT combines practical engineering and thoughtful design to ship products that solve important problems. We focus on simplicity, performance and clear communication.</p>
-							<a class="cta" href="../pages/contact.html">Work with us →</a>
-						</div>
-					</div>
-					<div class="hero-graphic" aria-hidden="true">About</div>
-				</section>
+    /* Footer */
+    footer{margin-top:36px;padding:24px 0;color:#64748b;border-top:1px solid #e6eef9}
 
-				<section class="grid" aria-labelledby="mission">
-					<div class="card">
-						<h3 id="mission">Our mission</h3>
-						<p>Deliver accessible, maintainable software engineered for scale. We help teams move faster while keeping code quality and user experience front-and-center.</p>
-					</div>
+    /* Responsive nav (small screens) */
+    .menu-toggle{display:none}
+    @media (max-width:760px){
+      .hero{grid-template-columns:1fr}
+      nav ul{display:none}
+      .menu-toggle{display:inline-block;border:0;background:transparent;font-weight:700}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">IT</div>
+        <div>
+          <div style="font-weight:800">B.Tech in Information Technology</div>
+          <div class="muted" style="font-size:13px">Department of Computer Science & IT</div>
+        </div>
+      </div>
 
-					<div class="cards">
-						<div class="card">
-							<h3>Product Engineering</h3>
-							<p>End-to-end development: prototyping, implementation, and iteration with measurable outcomes.</p>
-						</div>
-						<div class="card">
-							<h3>UX & Design</h3>
-							<p>Design systems, interaction patterns and accessible interfaces that delight users.</p>
-						</div>
-						<div class="card">
-							<h3>Cloud & DevOps</h3>
-							<p>Reliable deployment pipelines, monitoring and infrastructure automation for production readiness.</p>
-						</div>
-					</div>
-				</section>
+      <div>
+        <button class="menu-toggle" aria-expanded="false" id="menuToggle">Menu</button>
+        <nav aria-label="Main navigation">
+          <ul id="navList">
+            <li><a href="aboutus.html">About</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="#curriculum">Curriculum</a></li>
+            <li><a href="faculty.html">Faculty</a></li>
+            <li><a href="admission.html">Admission</a></li>
+            <li><a class="cta" href="apply.html">Apply</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
 
-				<section style="margin-top:22px">
-					<h2 style="margin:0 0 10px">Team</h2>
-					<div class="team">
-						<div class="member">
-							<div class="avatar">AL</div>
-							<h4>Alice Larson</h4>
-							<p>Lead Engineer — frontend, accessibility</p>
-						</div>
-						<div class="member">
-							<div class="avatar">RG</div>
-							<h4>Ravi Gupta</h4>
-							<p>Backend & Cloud</p>
-						</div>
-						<div class="member">
-							<div class="avatar">MK</div>
-							<h4>Maya Khan</h4>
-							<p>Product & Design</p>
-						</div>
-						<div class="member">
-							<div class="avatar">TS</div>
-							<h4>Tom Smith</h4>
-							<p>DevOps / SRE</p>
-						</div>
-					</div>
-				</section>
+    <main>
+      <section class="hero" id="about">
+        <div>
+          <h1>Bachelor of Technology In Information Technology MIS</h1>
+          <p>Prepare for a fast-paced career designing, building, and securing modern information systems. Our B.Tech in IT blends software engineering,Development Operations,networking, cybersecurity, data systems, and project-based learning to produce industry-ready graduates.</p>
 
-				<section style="margin-top:22px">
-					<h2 style="margin:0 0 10px">Our story</h2>
-					<div class="timeline">
-						<div class="t-item">
-							<div class="t-dot" aria-hidden></div>
-							<div class="t-body"><strong>2019</strong> <p style="margin-top:6px">Founded by engineers frustrated with overcomplicated tooling.</p></div>
-						</div>
-						<div class="t-item">
-							<div class="t-dot"></div>
-							<div class="t-body"><strong>2021</strong> <p style="margin-top:6px">First product launch; reached thousands of users in week one.</p></div>
-						</div>
-						<div class="t-item">
-							<div class="t-dot"></div>
-							<div class="t-body"><strong>Today</strong> <p style="margin-top:6px">Helping teams ship reliable, maintainable software across industries.</p></div>
-						</div>
-					</div>
-				</section>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#admission">Apply Now</a>
+            <a class="btn btn-outline" href="#curriculum">View Curriculum</a>
+          </div>
 
-				<section style="margin-top:28px;padding:18px;background:var(--glass);border-radius:10px;display:flex;align-items:center;justify-content:space-between;gap:12px">
-					<div>
-						<strong>Ready to start a project?</strong>
-						<div style="color:var(--muted);">Tell us about your goals and we'll respond within 48 hours.</div>
-					</div>
-					<div>
-						<a class="cta" href="../pages/contact.html">Get in touch</a>
-					</div>
-				</section>
+          <div style="margin-top:18px;display:flex;gap:12px;flex-wrap:wrap">
+            <div class="card" style="display:inline-block;min-width:160px">
+              <strong>Duration</strong>
+              <div class="muted">4 years (full-time)</div>
+            </div>
+            <div class="card" style="display:inline-block;min-width:160px">
+              <strong>Mode</strong>
+              <div class="muted">On-campus / Hybrid</div>
+            </div>
+            <div class="card" style="display:inline-block;min-width:160px">
+              <strong>Intake</strong>
+              <div class="muted">September & February</div>
+            </div>
+          </div>
+        </div>
 
-			</main>
+        <div>
+          <img alt="IT illustration" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='520' height='320'><rect width='100%' height='100%' fill='%23eef2ff'/><g transform='translate(30,20)'><rect x='0' y='0' rx='16' ry='16' width='460' height='280' fill='%23fff' stroke='%23e2e8f0'/><text x='28' y='48' font-size='20' fill='%237c3aed' font-family='Arial' font-weight='700'>Build the future with code</text><text x='28' y='86' font-size='14' fill='%23334755'>Software — Networks — Security — Data</text></g></svg>" style="max-width:100%;border-radius:12px;box-shadow:0 10px 30px rgba(2,6,23,0.06)" />
+        </div>
+      </section>
 
-			<footer>
-				<div>© <strong>BtechIT</strong> — Engineering & design</div>
-				<div style="display:flex;gap:12px">
-					<a href="../pages/contact.html" style="color:var(--muted);text-decoration:none">Contact</a>
-					<a href="#" style="color:var(--muted);text-decoration:none">Privacy</a>
-				</div>
-			</footer>
+      <section id="programs" class="grid" style="margin-top:22px">
+        <h2>Core Program Tracks</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Software Engineering</h3>
+            <p class="muted">Programming, software design, testing, DevOps, and cloud-native development.</p>
+          </article>
+          <article class="card">
+            <h3>Network & Systems</h3>
+            <p class="muted">Network design, administration, virtualization, and distributed systems.</p>
+          </article>
+          <article class="card">
+            <h3>Cybersecurity</h3>
+            <p class="muted">Security fundamentals, cryptography, forensics, and secure development practices.</p>
+          </article>
+          <article class="card">
+            <h3>Data & AI</h3>
+            <p class="muted">Databases, analytics, machine learning, and data engineering.</p>
+          </article>
+        </div>
+      </section>
 
-		</div>
-	</body>
-</html>
+      <section id="curriculum" style="margin-top:26px">
+        <h2>Sample Curriculum</h2>
+        <div class="card curriculum">
+          <h3>Year 1</h3>
+          <ul>
+            <li>Introduction to Programming</li>
+            <li>Discrete Mathematics</li>
+            <li>Computer Systems & Architecture</li>
+            <li>Calculus & Statistics</li>
+            <li>Communication Skills</li>
+          </ul>
+
+          <h3>Year 2</h3>
+          <ul>
+            <li>Data Structures & Algorithms</li>
+            <li>Database Systems</li>
+            <li>Operating Systems</li>
+            <li>Computer Networks</li>
+            <li>Object-Oriented Design</li>
+          </ul>
+
+          <h3>Year 3</h3>
+          <ul>
+            <li>Software Engineering Project I</li>
+            <li>Web & Mobile Development</li>
+            <li>Cybersecurity Fundamentals</li>
+            <li>Machine Learning Basics</li>
+            <li>Electives / Internship</li>
+          </ul>
+
+          <h3>Year 4</h3>
+          <ul>
+            <li>Capstone Project</li>
+            <li>Advanced Topics (Cloud, Big Data, Security)</li>
+            <li>Professional Practice & Ethics</li>
+            <li>Industry Placement / Final Internship</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="faculty" style="margin-top:26px">
+        <h2>Faculty & Mentors</h2>
+        <div class="faculty">
+          <div class="card">
+            <div style="display:flex;gap:12px;align-items:center">
+              <div class="avatar">AS</div>
+              <div>
+                <strong>Dr. A. Sen</strong>
+                <div class="muted">Head of Department — Networks & Systems</div>
+              </div>
+            </div>
+            <p class="muted" style="margin-top:12px">Research: Distributed systems, edge computing. Email: asen@example.edu</p>
+          </div>
+
+          <div class="card">
+            <div style="display:flex;gap:12px;align-items:center">
+              <div class="avatar">RK</div>
+              <div>
+                <strong>Prof. R. Kumar</strong>
+                <div class="muted">Software Engineering</div>
+              </div>
+            </div>
+            <p class="muted" style="margin-top:12px">Research: Software reliability, DevOps. Email: rkumar@example.edu</p>
+          </div>
+
+          <div class="card">
+            <div style="display:flex;gap:12px;align-items:center">
+              <div class="avatar">LM</div>
+              <div>
+                <strong>Ms. L. Mubiru</strong>
+                <div class="muted">Cybersecurity Lecturer</div>
+              </div>
+            </div>
+            <p class="muted" style="margin-top:12px">Focus: Security education and student competitions. Email: lmubiru@example.edu</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="admission" style="margin-top:26px">
+        <h2>Admission & How to Apply</h2>
+        <div class="card">
+          <p class="muted">Eligibility: High school diploma with strong mathematics; specific country/institution requirements may apply. International students should check visa and language requirements.</p>
+          <ol>
+            <li>Prepare transcripts, CV, and a statement of purpose.</li>
+            <li>Submit the online application and pay the application fee.</li>
+            <li>Attend interview (if required) and provide references.</li>
+            <li>Receive offer and confirm enrollment before the deadline.</li>
+          </ol>
+          <p class="muted"><strong>Scholarships:</strong> Merit- and need-based scholarships are available — check the scholarships page for details.</p>
+        </div>
+      </section>
+
+      <section id="contact" style="margin-top:26px">
+        <h2>Contact & Enquiries</h2>
+        <div style="display:grid;grid-template-columns:1fr 340px;gap:18px">
+          <div class="card">
+            <h3>Get in touch</h3>
+            <p class="muted">For program enquiries, admissions, and industry partnerships please contact the department office.</p>
+            <p><strong>Office:</strong> Room 212, Tech Building</p>
+            <p><strong>Email:</strong> Btech@gmail.com</p>
+            <p><strong>Phone:</strong> +250 781628283</p>
+          </div>
+
+          <div class="card">
+            <h3>Apply / Ask a Question</h3>
+            <form onsubmit="event.preventDefault();alert('Thank you — we received your message!')">
+              <input type="text" name="name" placeholder="Full name" required />
+              <input type="email" name="email" placeholder="Email address" required />
+              <select name="inquiry">
+                <option>General enquiry</option>
+                <option>Admission</option>
+                <option>Scholarships</option>
+                <option>Industry partnership</option>
+              </select>
+              <textarea name="message" placeholder="Your message"></textarea>
+              <button type="submit" class="btn btn-primary">Send message</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
+        <div>
+          <strong>B.Tech in IT</strong>
+          <div class="muted">Department of Computer Science & IT — Empowering the next generation of technologists.</div>
+        </div>
+        <div class="muted">© <span id="year"></span> Department of IT</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // set year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // simple mobile menu toggle
+    const toggle = document.getElementById('menuToggle');
+    const navList = document.getElementById('navList');
+    toggle?.addEventListener('click', ()=>{
+      const expanded = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!expanded));
+      if(navList.style.display === 'block') navList.style.display = '';
+      else navList.style.display = 'block';
+    });
+  </script>
+</body>
+</html>   
