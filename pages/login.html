@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login — RP Ngoma College</title>
+  <meta name="description" content="Login to RP Ngoma College Portal" />
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+  <style>
+    /* Basic reset */
+    ::before,*::after{box-sizing:border-box}
+    html,body{height:100%;margin:0}
+    body{font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;line-height:1.5;color:#0f172a;background:linear-gradient(180deg,#b2e4ec 0%,#b5cbe8 100%);display:flex;align-items:center;justify-content:center}
+
+    /* Login container */
+    .login-container{background:white;border-radius:16px;box-shadow:0 10px 40px rgba(15,23,42,0.1);padding:36px;max-width:400px;width:100%}
+
+    /* Title */
+    .login-container h1{margin:0 0 8px 0;font-size:24px;text-align:center;color:#0f172a}
+    .subtitle{text-align:center;color:#64748b;font-size:14px;margin-bottom:24px}
+
+    /* Logo */
+    .logo-section{text-align:center;margin-bottom:24px}
+    .logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,#0ea5e9,#7c3aed);display:inline-flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px;margin-bottom:12px}
+
+    /* Form */
+    form{display:grid;gap:16px}
+    .form-group{display:grid;gap:6px}
+    label{font-weight:600;color:#0f172a;font-size:14px}
+    input[type="text"],input[type="password"]{padding:10px 12px;border:1px solid #e6e9ef;border-radius:8px;font-size:15px;font-family:inherit}
+    input[type="text"]:focus,input[type="password"]:focus{outline:none;border-color:#0ea5e9;box-shadow:0 0 0 3px rgba(14,165,233,0.1)}
+
+    /* Remember me */
+    .remember-me{display:flex;align-items:center;gap:8px;font-size:14px}
+    input[type="checkbox"]{cursor:pointer}
+
+    /* Submit button */
+    .btn-login{background:linear-gradient(135deg,#0ea5e9,#06b6d4);color:white;padding:12px 24px;border-radius:10px;border:0;font-weight:700;cursor:pointer;font-size:15px;transition:all 0.3s ease;box-shadow:0 4px 12px rgba(14,165,233,0.3);width:100%}
+    .btn-login:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(14,165,233,0.4)}
+    .btn-login:active{transform:translateY(0)}
+
+    /* Links */
+    .login-links{display:flex;justify-content:space-between;font-size:13px;gap:8px}
+    .login-links a{color:#0ea5e9;text-decoration:none;font-weight:600}
+    .login-links a:hover{text-decoration:underline}
+
+    /* Footer */
+    .login-footer{text-align:center;margin-top:18px;color:#64748b;font-size:13px}
+
+    /* Responsive */
+    @media (max-width:500px){
+      .login-container{padding:24px}
+    }
+  </style>
+</head>
+<body>
+  <div class="login-container">
+    <div class="logo-section">
+      <div class="logo">RP</div>
+    </div>
+
+    <h1>WELCOME TO RP NGOMA COLLEGE</h1>
+    <div class="subtitle">B.Tech in Information Technology Portal</div>
+
+    <form onsubmit="event.preventDefault(); handleLogin()">
+      <div class="form-group">
+        <label for="username">Username or Email</label>
+        <input type="text" id="username" name="username" placeholder="Enter your username" required />
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Enter your password" required />
+      </div>
+
+      <div class="remember-me">
+        <input type="checkbox" id="remember" name="remember" />
+        <label for="remember" style="margin:0;font-weight:400">Remember me</label>
+      </div>
+
+      <button type="submit" class="btn-login">Login</button>
+    </form>
+
+    <div class="login-links">
+      <a href="#forgot">Forgot Password?</a>
+      <a href="index.html">Continue as Guest</a>
+    </div>
+
+    <div class="login-footer">
+      <p>© 2025 RP Ngoma College — Department of Computer Science & IT</p>
+    </div>
+  </div>
+
+  <script>
+    function handleLogin() {
+      const username = document.getElementById('username').value;
+      const password = document.getElementById('password').value;
+      
+      if (username && password) {
+        alert('Login successful! Redirecting to dashboard...');
+        // Redirect to index.html after login
+        window.location.href = 'index.html';
+      }
+    }
+  </script>
+</body>
+</html>

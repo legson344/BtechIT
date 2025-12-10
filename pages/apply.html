@@ -18,7 +18,9 @@
     form{display:grid;gap:12px}
     input,textarea,select{padding:10px;border-radius:8px;border:1px solid #e6e9ef;font-size:15px}
     textarea{min-height:110px}
-    .btn{padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:700;background:#0ea5e9;color:white;border:0}
+    .btn{padding:12px 24px;border-radius:10px;text-decoration:none;font-weight:700;background:linear-gradient(135deg,#0ea5e9,#06b6d4);color:white;border:0;transition:all 0.3s ease;cursor:pointer;box-shadow:0 4px 12px rgba(14,165,233,0.3)}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(14,165,233,0.4)}
+    .btn:active{transform:translateY(0)}
     .muted{color:#64748b;font-size:14px}
     footer{margin-top:36px;padding:24px 0;color:#64748b;border-top:1px solid #e6eef9}
   </style>
@@ -41,6 +43,7 @@
           <li><a href="faculty.html">Faculty</a></li>
           <li><a href="admission.html">Admission</a></li>
           <li><a class="cta" href="apply.html">Apply</a></li>
+          <li><a class="cta" href="logout.html">Logout</a></li>
         </ul>
       </nav>
     </header>

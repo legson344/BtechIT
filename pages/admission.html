@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Admission — B.Tech in IT</title>
+  <title>Admission — B.Tech in IT</title>  
   <meta name="description" content="Admission information for the B.Tech in IT program" />
   <style>
     ::before,*::after{box-sizing:border-box}
@@ -13,9 +13,16 @@
     header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
     .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,#0ea5e9,#7c3aed);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:18px}
     nav ul{list-style:none;display:flex;gap:18px;margin:0;padding:0}
-    nav a{color:#0f172a;text-decoration:none;font-weight:600}
+    nav a{color:#0f172a;text-decoration:none;font-weight:600;transition:all 0.3s ease}
+    nav a:hover{color:#0ea5e9;text-decoration:none}
+    .cta{background:linear-gradient(135deg,#0ea5e9,#06b6d4);color:white;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:700;border:0;transition:all 0.3s ease;box-shadow:0 4px 12px rgba(14,165,233,0.3);cursor:pointer;display:inline-block}
+    .cta:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(14,165,233,0.4)}
+    .cta:active{transform:translateY(0)}
     .card{background:white;border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
     .muted{color:#64748b;font-size:14px}
+    table{width:100%;border-collapse:collapse;margin-top:16px}
+    th,td{border:1px solid #e6eef9;padding:8px;text-align:left}
+    th{background:#f1f5f9;font-weight:600}
     footer{margin-top:36px;padding:24px 0;color:#64748b;border-top:1px solid #e6eef9}
   </style>
 </head>
@@ -37,21 +44,65 @@
           <li><a href="faculty.html">Faculty</a></li>
           <li><a href="admission.html">Admission</a></li>
           <li><a class="cta" href="apply.html">Apply</a></li>
+          <li><a class="cta" href="logout.html">Logout</a></li>
         </ul>
       </nav>
     </header>
 
     <main>
-      <h1>Admission & How to Apply</h1>
+      <h1>Admission & Student Information</h1>
       <div class="card">
-        <p class="muted">Eligibility: High school diploma with strong mathematics; specific country/institution requirements may apply. International students should check visa and language requirements.</p>
-        <ol>
-          <li>Prepare transcripts, CV, and a statement of purpose.</li>
-          <li>Submit the online application and pay the application fee.</li>
-          <li>Attend interview (if required) and provide references.</li>
-          <li>Receive offer and confirm enrollment before the deadline.</li>
-        </ol>
-        <p class="muted"><strong>Scholarships:</strong> Merit- and need-based scholarships are available — check the scholarships page for details.</p>
+        <table>
+          <thead>
+            <tr>
+              <th>RegNumber</th>
+              <th>First Name</th>
+              <th>Last Name</th>
+              <th>Gender</th>
+              <th>Grade</th>
+              <th>Department</th>
+              <th>Option</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>25RP19764</td>
+              <td>Furaha</td>
+              <td>Dieudonee</td>
+              <td>Male</td>
+              <td>A</td>
+              <td>Information Technology</td>
+              <td>Full-time</td>
+            </tr>
+            <tr>
+              <td>25RP19765</td>
+              <td>Alice</td>
+              <td>Smith</td>
+              <td>Female</td>
+              <td>B+</td>
+              <td>Information Technology</td>
+              <td>Full-time</td>
+            </tr>
+            <tr>
+              <td>25RP19732</td>
+              <td>John</td>
+              <td>Doe</td>
+              <td>Male</td>
+              <td>A-</td>
+              <td>Information Technology</td>
+              <td>Part-time</td>
+            </tr>
+            <tr>
+              <td>25RP19761</td>
+              <td>Mary</td>
+              <td>Johnson</td>
+              <td>Female</td>
+              <td>B</td>
+              <td>Information Technology</td>
+              <td>Full-time</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </main>
 

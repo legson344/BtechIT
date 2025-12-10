@@ -7,23 +7,86 @@
   <meta name="description" content="About the B.Tech in Information Technology program" />
   <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
   <style>
-    /* reused styles from index.html (kept minimal for consistency) */
+    /* Shared basic styling */
     ::before,*::after{box-sizing:border-box}
     html,body{height:100%}
-    body{margin:0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial;line-height:1.5;color:#0f172a;background:linear-gradient(180deg,#f8fafc 0%,#ffffff 100%)}
+    body{
+      margin:0;
+      font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+      line-height:1.5;
+      color:#0f172a;
+      background:linear-gradient(180deg,#f8fafc 0%,#ffffff 100%);
+    }
+
     .container{max-width:1100px;margin:0 auto;padding:24px}
+
+    /* Header */
     header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
     .brand{display:flex;gap:12px;align-items:center}
-    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,#0ea5e9,#7c3aed);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:18px}
-    nav ul{list-style:none;display:flex;gap:18px;margin:0;padding:0}
-    nav a{color:#0f172a;text-decoration:none;font-weight:600}
+    .logo{
+      width:56px;height:56px;
+      border-radius:10px;
+      background:linear-gradient(135deg,#0ea5e9,#7c3aed);
+      display:flex;align-items:center;justify-content:center;
+      color:white;font-weight:700;font-size:18px;
+    }
+
+    /* Nav links */
+    nav ul{
+      list-style:none;display:flex;gap:18px;margin:0;padding:0;
+    }
+    nav a{
+      color:#0f172a;
+      text-decoration:none;
+      font-weight:600;
+      transition:all 0.3s ease;
+    }
+    nav a:hover{
+      color:#0ea5e9;
+    }
+
+    /* Gradient buttons (Apply + Logout) */
+    .cta{
+      background:linear-gradient(135deg,#0ea5e9,#06b6d4);
+      color:white !important;
+      padding:10px 18px;
+      border-radius:8px;
+      text-decoration:none;
+      font-weight:700;
+      border:0;
+      transition:all 0.3s ease;
+      box-shadow:0 4px 12px rgba(14,165,233,0.3);
+      cursor:pointer;
+      display:inline-block;
+    }
+    .cta:hover{
+      transform:translateY(-2px);
+      box-shadow:0 6px 20px rgba(14,165,233,0.4);
+    }
+    .cta:active{transform:translateY(0)}
+
+    /* Card + text styling */
     .muted{color:#64748b;font-size:14px}
-    .card{background:white;border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
-    footer{margin-top:36px;padding:24px 0;color:#64748b;border-top:1px solid #e6eef9}
+    .card{
+      background:white;
+      border-radius:12px;
+      padding:18px;
+      box-shadow:0 6px 18px rgba(15,23,42,0.06);
+    }
+
+    footer{
+      margin-top:36px;
+      padding:24px 0;
+      color:#64748b;
+      border-top:1px solid #e6eef9;
+    }
   </style>
 </head>
 <body>
+
   <div class="container">
+
+    <!-- Header -->
     <header>
       <div class="brand">
         <div class="logo">IT</div>
@@ -32,6 +95,7 @@
           <div class="muted" style="font-size:13px">Department of Computer Science & IT</div>
         </div>
       </div>
+
       <nav aria-label="Main navigation">
         <ul>
           <li><a href="index.html">Home</a></li>
@@ -39,16 +103,24 @@
           <li><a href="programs.html">Programs</a></li>
           <li><a href="faculty.html">Faculty</a></li>
           <li><a href="admission.html">Admission</a></li>
+
+          <!-- Gradient buttons -->
           <li><a class="cta" href="apply.html">Apply</a></li>
+          <li><a class="cta" href="logout.html">Logout</a></li>
         </ul>
       </nav>
     </header>
 
+    <!-- Main content -->
     <main>
       <section>
         <h1>About the Program</h1>
         <div class="card">
-          <p>Prepare for a fast-paced career designing, building, and securing modern information systems. Our B.Tech in IT blends software engineering, DevOps, networking, cybersecurity, data systems, and project-based learning to produce industry-ready graduates.</p>
+          <p>
+            Prepare for a fast-paced career designing, building, and securing modern information systems.
+            Our B.Tech in IT blends software engineering, DevOps, networking, cybersecurity, data systems,
+            and project-based learning to produce industry-ready graduates.
+          </p>
 
           <div style="margin-top:18px;display:flex;gap:12px;flex-wrap:wrap">
             <div class="card" style="display:inline-block;min-width:160px">
@@ -68,19 +140,24 @@
       </section>
     </main>
 
+    <!-- Footer -->
     <footer>
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
         <div>
           <strong>B.Tech in IT</strong>
-          <div class="muted">Department of Computer Science & IT — Empowering the next generation of technologists.</div>
+          <div class="muted">
+            Department of Computer Science & IT — Empowering the next generation of technologists.
+          </div>
         </div>
         <div class="muted">© <span id="year"></span> Department of IT</div>
       </div>
     </footer>
+
   </div>
 
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
   </script>
+
 </body>
 </html>

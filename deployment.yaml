@@ -1,20 +1,22 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: node-deployment
+  name: btech-web-deployment
+  labels:
+    app: btech-web
 spec:
-  replicas: 1
+  replicas: 3
   selector:
     matchLabels:
-      app: node-app
+      app: btech-web
   template:
     metadata:
       labels:
-        app: node-app
+        app: btech-web
     spec:
       containers:
-        - name: node
-          image: btech:dev
-          imagePullPolicy: Never
-          ports:
-            - containerPort: 3000
+      - name: btech-web
+        image: btech:latest    # <-- must match image you built
+        imagePullPolicy: Never         # <-- important for local images
+        ports:
+        - containerPort: 3000
